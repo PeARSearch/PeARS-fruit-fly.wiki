@@ -3,10 +3,12 @@ On this page, we will be reporting results from our experiments with the 'raw' f
 ## The datasets
 
 * [20_newsgroups](http://qwone.com/~jason/20Newsgroups/): We are using <a href="http://qwone.com/~jason/20Newsgroups/20news-bydate.tar.gz">http://qwone.com/~jason/20Newsgroups/20news-bydate.tar.gz</a>
-* WoS
+* [WoS](https://data.mendeley.com/datasets/9rw3vkcfy4/6)
 * Wikipedia
 
 ## Wordpiece vocabulary
+
+The wordpiece vocabulary currently provided in the repo was extracted over the 20_newsgroups dataset. Ideally, we should pick the vocabulary that performs best across all datasets, including Common Crawl. Question: should we extract a new vocabulary from a larger corpus?
 
 ## Hyperparameter tuning
 
