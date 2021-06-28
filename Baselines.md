@@ -1,10 +1,8 @@
-# Fruit fly baselines
-
 On this page, we will be reporting results from our experiments with the 'raw' fruit fly.
 
 ## The datasets
 
-* 20_newsgroup
+* [20_newsgroups](http://qwone.com/~jason/20Newsgroups/): We are using [http://qwone.com/~jason/20Newsgroups/20news-bydate.tar.gz](http://qwone.com/~jason/20Newsgroups/20news-bydate.tar.gz}
 * WoS
 * Wikipedia
 
