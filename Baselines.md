@@ -2,7 +2,7 @@ On this page, we will be reporting results from our experiments with the 'raw' f
 
 ## The datasets
 
-* [20_newsgroups](http://qwone.com/~jason/20Newsgroups/): We are using [http://qwone.com/~jason/20Newsgroups/20news-bydate.tar.gz](http://qwone.com/~jason/20Newsgroups/20news-bydate.tar.gz}
+* [20_newsgroups](http://qwone.com/~jason/20Newsgroups/): We are using <a href="http://qwone.com/~jason/20Newsgroups/20news-bydate.tar.gz">http://qwone.com/~jason/20Newsgroups/20news-bydate.tar.gz</a>
 * WoS
 * Wikipedia
 
