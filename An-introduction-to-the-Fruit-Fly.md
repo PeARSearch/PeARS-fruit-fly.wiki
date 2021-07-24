@@ -1,5 +1,11 @@
 The Fruit Fly Algorithm (FFA), a technique derived from the olfactory system of the species *Drosophila melanogaster*, implements a kind of local-sensitivity hashing relying on random projections. 
 
+## The FFA in a nutshell
+
+The FFA is a very simple and elegant algorithm, implemented as a feedforward neural network with two layers only. A description of the algorithm is provided in Dasgupta et al (2016). We use here the description of Herbelot and Preissner (2019), who ported the original algorithm to a Natural Language Processing setting.
+
+![The architecture of the fruit fly](https://journals.openedition.org/ijcol/docannexe/image/609/img-1-small480.jpg)
+
 ## Setting up a vocabulary
 
 ## Getting a document vector via the FFA
